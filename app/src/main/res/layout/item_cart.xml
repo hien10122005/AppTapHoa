@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tvCartName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tên SP"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvCartPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Giá"
+            android:textColor="#757575"
+            android:textSize="12sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#F5F5F5"
+        android:paddingHorizontal="4dp">
+        <ImageButton
+            android:id="@+id/btnCartMinus"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:background="?selectableItemBackground"
+            android:tint="#757575"/>
+        <TextView
+            android:id="@+id/tvCartQuantity"
+            android:layout_width="32dp"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:gravity="center"
+            android:textColor="#212121"
+            android:textStyle="bold"/>
+        <ImageButton
+            android:id="@+id/btnCartPlus"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_input_add"
+            android:background="?selectableItemBackground"
+            android:tint="#757575"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvCartTotal"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:text="0 đ"
+        android:gravity="end"
+        android:textColor="#E53935"
+        android:textStyle="bold"
+        android:layout_marginStart="8dp"/>
+
+</LinearLayout>

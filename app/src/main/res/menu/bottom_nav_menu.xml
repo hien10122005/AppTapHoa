@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inventory"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Kho hàng" />
+    <item
+        android:id="@+id/nav_pos"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Bán hàng" />
+    <item
+        android:id="@+id/nav_customer"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Khách Hàng" />
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Thống kê" />
+</menu>
